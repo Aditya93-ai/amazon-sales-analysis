@@ -100,7 +100,7 @@ Power BI Dashboard (Interactive Visuals, Slicer)
 
 ## Dashboard Preview
 
-![Amazon Sales Analysis Dashboard](dashboard_screenshot.png)
+![Amazon_Sales_Visualization.pbix](dashboard_screenshot.png)
 
 > *Built using Power BI Desktop. Features 6 visuals and an interactive category slicer.*
 
